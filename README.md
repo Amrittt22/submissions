@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Amrittt22/submissions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Amrittt22/submissions/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/Amrittt22/submissions/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/Amrittt22/submissions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Amrittt22/submissions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Amrittt22/submissions/tree/master/0072-edit-distance) |
@@ -455,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Amrittt22/submissions/tree/master/0021-merge-two-sorted-lists) |
+| [0044-wildcard-matching](https://github.com/Amrittt22/submissions/tree/master/0044-wildcard-matching) |
 | [0143-reorder-list](https://github.com/Amrittt22/submissions/tree/master/0143-reorder-list) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Amrittt22/submissions/tree/master/3483-unique-3-digit-even-numbers) |
 ## String
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Amrittt22/submissions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/Amrittt22/submissions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Amrittt22/submissions/tree/master/0043-multiply-strings) |
+| [0044-wildcard-matching](https://github.com/Amrittt22/submissions/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Amrittt22/submissions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Amrittt22/submissions/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Amrittt22/submissions/tree/master/0072-edit-distance) |
@@ -590,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Amrittt22/submissions/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/Amrittt22/submissions/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Amrittt22/submissions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Amrittt22/submissions/tree/master/0134-gas-station) |
 | [0678-valid-parenthesis-string](https://github.com/Amrittt22/submissions/tree/master/0678-valid-parenthesis-string) |
